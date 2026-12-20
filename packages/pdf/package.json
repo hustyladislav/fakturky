@@ -16,13 +16,13 @@
   },
   "dependencies": {
     "@fakturky/domain": "workspace:*",
-    "@react-pdf/renderer": "4.9.0",
+    "@react-pdf/renderer": "4.9.2",
     "react": "19.3.1"
   },
   "devDependencies": {
-    "@napi-rs/canvas": "1.1.0",
+    "@napi-rs/canvas": "1.2.1",
     "@types/node": "catalog:",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "@types/react-dom": "19.3.0",
     "react-dom": "19.3.1",
     "typescript": "catalog:",
